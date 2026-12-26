@@ -58,7 +58,7 @@ class Clamp:
 
 
 def mesh_frame_pose(R, t):
-    """Pose of the network frame -> 4 x 4 matrix in the mesh frame, as a starting pose for a downstream registration.
+    """Pose of the network frame -> 4 x 4 matrix in the mesh frame, for software that works in that frame.
     The deformation coefficients keep their meaning; c_z is the displacement along the height axis of both frames."""
     U, _, V = np.linalg.svd(R)
     G = np.eye(4)

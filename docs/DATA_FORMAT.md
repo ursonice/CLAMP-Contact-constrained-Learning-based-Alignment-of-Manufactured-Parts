@@ -28,7 +28,8 @@ data/<part>/            part = front, left or right
 
 **meshes.npz** (mesh frame): `part_vertices (V, 3)`, `part_faces (F, 3)`, `fixture_vertices`, `fixture_faces`. The part is in its
 design position in the fixture. Both meshes must be closed, because the sign of the distance tells inside from outside. Where the
-two CAD models overlap in the design position, the overlap depth is used as the local contact tolerance.
+two CAD models overlap in the design position, the overlap depth is used as the local contact tolerance. Faces without area
+have no normal; a downstream registration that starts with a scan point next to one fails.
 
 **cad_points.npz** (network frame): `points (N, 3)`, about 18,000 points on the surface that faces the camera,
 and `normals (N, 3)`.
