@@ -1,0 +1,53 @@
+# data, CAD models, scans, weights and results
+data/
+runs/
+results/
+logs/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.xz
+*.zip
+*.tar
+*.tar.gz
+*.stp
+*.step
+*.stl
+*.obj
+*.ply
+*.pcd
+*.jsonl
+*.log
+
+# AI assistant sessions and settings
+.claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.codex/
+.cursor/
+.aider*
+AGENTS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# secrets, editors, system
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+*.swp
